@@ -1,0 +1,12 @@
+<h1>Bienvenido a tus datos:</h1>
+<ul>
+  <li>name: {{name()}}</li>
+  <li>age: {{age()}}</li>
+  <li>{{heroDescription()}}</li>
+</ul>
+<!-- <h2>Capitalizado: {{capitalizedName()}}</h2> -->
+ <h2>{{name() | uppercase }}</h2>
+<button (click)="changeHero()" >Cambiar heroe</button>
+<button (click)="resetForm()" >resetForm</button>
+<button (click)="changeAge()" >cambiar edad</button>
+
